@@ -12,7 +12,7 @@ function App() {
           onClick={() => setDarkMode(!darkMode)}
           className="mb-8 px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-full shadow-lg transition-colors"
         >
-          {darkMode ? "☀️ Light Mode" : "🌙 Dark Mode"}
+          {darkMode ? "☀️ Light Mode Tonmoy" : "🌙 Dark Mode"}
         </button>
 
         {/* প্রোফাইল কার্ড */}
